@@ -1,6 +1,6 @@
 line_name,stop_name,sequence,time_offset
-Route 20,5th / Colorado,1,0
-Route 20,5th / Colorado,2,0
+Route 20,5th / Colorado 1,1,0
+Route 20,5th / Colorado 2,2,0
 Route 20,5th / Santa Monica,3,2
 Route 20,Wilshire / 6th,4,4
 Route 20,Wilshire / Lincoln,5,5
