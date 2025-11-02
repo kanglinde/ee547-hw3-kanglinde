@@ -8,5 +8,6 @@ COPY requirements.txt .
 RUN pip install -r requirements.txt
 
 COPY schema.sql load_data.py queries.py ./
+COPY data/ /app/data
 
 CMD ["python", "load_data.py"]
