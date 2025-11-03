@@ -13,9 +13,12 @@ echo "Deploying to EC2 instance: $EC2_IP"
 # Copy files
 scp -i "$KEY_FILE" api_server.py ec2-user@"$EC2_IP":~
 scp -i "$KEY_FILE" requirements.txt ec2-user@"$EC2_IP":~
+scp -i "$KEY_FILE" query_papers.py ec2-user@"$EC2_IP":~
 
 # Install dependencies and start server
 ssh -i "$KEY_FILE" ec2-user@"$EC2_IP" << 'EOF'
+  sudo yum install python3 python3-pip -y  # Amazon Linux
+
   pip3 install -r requirements.txt
 
   # Kill existing server if running
